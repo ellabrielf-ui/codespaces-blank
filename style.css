@@ -1,0 +1,142 @@
+/* North Star Bakery Website */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #FFF8EF;
+    color: #33302B;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #78452F;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header img {
+    max-width: 140px;
+    height: auto;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    color: #78452F;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+
+nav a:hover {
+    background-color: #C78D79;
+    border-radius: 5px;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #C78D79;
+    border-radius: 10px;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    margin: 0;
+}
+
+figcaption {
+    font-style: italic;
+    margin-top: 10px;
+}
+
+a {
+    color: #78452F;
+}
+
+input, select, textarea {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 1px solid #78452F;
+    border-radius: 5px;
+    font: inherit;
+}
+
+button {
+    background-color: #78452F;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #C78D79;
+    color: #33302B;
+}
+
+footer {
+    background-color: #78452F;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design for Larger Screens */
+
+@media (min-width: 768px) {
+    nav {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    main {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: stretch;
+    }
+
+    main section {
+        flex: 1 1 45%;
+        min-width: 0;
+    }
+}
